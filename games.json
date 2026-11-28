@@ -1,17 +1,7 @@
 [
   {
-    "title": "2048",
+    "title": "Snake",
     "thumbnail": "https://placeholder.com",
-    "iframeUrl": "https://play2048.co"
-  },
-  {
-    "title": "Hextris",
-    "thumbnail": "https://placeholder.com",
-    "iframeUrl": "https://hextris.io"
-  },
-  {
-    "title": "Example Local Game",
-    "thumbnail": "https://placeholder.com",
-    "iframeUrl": "./games/my-game/index.html"
+    "iframeUrl": "./games/snake/index.html"
   }
 ]
